@@ -7,13 +7,13 @@ This project aims to develop a Multi-Disease Prediction System using Patient Rec
 Three independent disease datasets were selected:
 
 ### 1. Heart Disease
-- Dataset: \[Heart Disease Dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset)
+- Dataset: [Heart Disease Dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset)
 - File: `heart.csv`
 ### 2. Diabetes
-- Dataset: \[Diabetes Prediction Dataset](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset)
-- - File: `diabetes\_prediction\_dataset.csv`
+- Dataset: [Diabetes Prediction Dataset](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset)
+- File: `diabetes\_prediction\_dataset.csv`
 ### 3. Pneumonia
-- Dataset: \[Chest X-Ray Pneumonia Dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+- Dataset: [Chest X-Ray Pneumonia Dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
 - Data: Chest X-ray images
 
 ## Week 01 Work Completed
