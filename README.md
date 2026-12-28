@@ -6,9 +6,9 @@ This project aims to develop a Multi-Disease Prediction System using Patient Rec
 ## Week 01 – Dataset Selection and Verification
 Three independent disease datasets were selected:
 
-### 1. Heart Disease
-- Dataset: [Heart Disease Dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset)
-- File: `heart.csv`
+### 1. Cardiovascular Disease
+- Dataset: [Cardiovascular Disease Dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset)
+- File: `cardio_train.csv`
 ### 2. Diabetes
 - Dataset: [Diabetes Prediction Dataset](https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset)
 - File: `diabetes_prediction_dataset.csv`
@@ -23,8 +23,17 @@ Three independent disease datasets were selected:
 - Checked missing values and duplicate records.
 - Counted and verified Pneumonia images.
 
-## Repository Structure
+## Week 02 Data Preprocessing
+- Loaded and inspected the Cardiovascular Disease and Diabetes datasets.
+- Inspected clinical units, categorical values and missing data.
+- Created separate preprocessing pipelines for each disease.
+- Fitted imputers and encoders using training data only.
+- Transformed test data separately.
+- Verified transformed feature names and dimensions.
+
+## Repository Structures
 - `Week_01_Dataset_Selection_and_Verification.ipynb` – Week 01 implementation and verification.
+- `Week_02_Data_PreProcessing.ipynb` – Week 02 structured data preprocessing.
 - `README.md` – Project information.
 - `.gitignore` – Excludes datasets and temporary files.
 
