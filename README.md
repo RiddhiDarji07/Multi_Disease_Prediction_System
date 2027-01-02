@@ -31,11 +31,20 @@ Three independent disease datasets were selected:
 - Transformed test data separately.
 - Verified transformed feature names and dimensions.
 
+## Week 03 Medical Image Preparation
+- Created image manifests with filename-derived patient IDs.
+- Performed patient-level Train, Validation and Test splitting.
+- Converted images to grayscale and resized them to 224×224.
+- Configured and visualized image augmentation.
+- Saved processed images and separate CSV manifests.
+- Verified image counts and zero patient/group overlap across splits.
+
 ## Repository Structures
-- `Week_01_Dataset_Selection_and_Verification.ipynb` – Week 01 implementation and verification.
-- `Week_02_Data_PreProcessing.ipynb` – Week 02 structured data preprocessing.
-- `README.md` – Project information.
-- `.gitignore` – Excludes datasets and temporary files.
+- `Week_01_Dataset_Selection_and_Verification.ipynb`
+- `Week_02_Data_PreProcessing.ipynb`
+- `Week_03_Medical_Img_Preparation.ipynb`
+- `README.md` – Project information
+- `.gitignore` – Excludes datasets and temporary files
 
 
 **Note:** Dataset files are not included in this repository. Please refer to the Kaggle links above.
